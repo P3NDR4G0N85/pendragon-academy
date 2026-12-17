@@ -3,7 +3,7 @@
 // Never put passwords, card details, or personal email/phone here.
 window.PENDRAGON_CONFIG = {
   // Venmo handle without "@", e.g. "UtherPendragon". Empty = coming soon.
-  venmoHandle: "",
+  venmoHandle: "LWPendragon",
   // Venture payment link you create (Stripe Payment Link, PayPal.me, etc.)
   // to receive founding support. Pendragon.ltd is not yet a registered company.
   // Empty = coming soon. This site never collects card details itself.

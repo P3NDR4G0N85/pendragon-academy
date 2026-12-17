@@ -3,7 +3,7 @@
 <link rel="icon" href="../favicon.svg" type="image/svg+xml">
 <style>
 *{box-sizing:border-box}body{margin:0;font-family:system-ui,sans-serif;background:#0a0a0a;color:#fff}
-.bg{min-height:100svh;background:linear-gradient(rgba(0,0,0,.18),rgba(0,0,0,.55)),url("little-samurai-ai.webp") center 18%/cover no-repeat fixed;display:flex;flex-direction:column;align-items:center;padding:28px 16px 36px;text-align:center}
+.bg{min-height:100svh;background:linear-gradient(rgba(0,0,0,.18),rgba(0,0,0,.55)),url("little-samurai-ai.svg") center 18%/cover no-repeat fixed;display:flex;flex-direction:column;align-items:center;padding:28px 16px 36px;text-align:center}
 .kicker{letter-spacing:.4em;color:#f5c542;font-weight:800;text-shadow:0 2px 8px #000;font-size:.8rem}
 h1{font-size:clamp(2.2rem,8vw,5.5rem);line-height:.95;margin:.15em 0 .1em;font-style:italic;text-transform:uppercase;text-shadow:4px 4px 0 #c8102e,0 4px 18px #000}
 h1 .slice{color:#f5c542}
@@ -17,12 +17,19 @@ h1 .slice{color:#f5c542}
 .panel h2{margin:0 0 6px}.panel p{margin:6px 0 14px}
 .note{color:#eee;text-shadow:0 2px 8px #000;max-width:760px;font-size:.85rem}
 .note a{color:#f5c542}
-</style></head><body><main class="bg">
+.adbar{position:fixed;inset:0 0 auto 0;z-index:9;display:flex;justify-content:space-between;align-items:center;padding:10px 14px;background:linear-gradient(rgba(0,0,0,.75),transparent);font-weight:800}
+.adbar .ad{background:#f5c542;color:#000;padding:2px 8px;border-radius:4px;font-size:.75rem;letter-spacing:.15em}
+#skip{background:rgba(0,0,0,.65);color:#fff;border:1px solid #fff;border-radius:999px;padding:8px 16px;font-weight:800;cursor:pointer}
+#skip:disabled{opacity:.75;cursor:wait}
+#bar{position:fixed;top:0;left:0;height:4px;background:#f5c542;width:0;z-index:10;transition:width 1s linear}
+.cta{animation:pulse 1.6s infinite}
+@keyframes pulse{0%,100%{transform:scale(1)}50%{transform:scale(1.06)}}
+</style></head><body><div id="bar"></div><div class="adbar"><span class="ad">AD</span><button id="skip" disabled>Skip in 5…</button></div><main class="bg">
 <p class="kicker">PENDRAGON PRESENTS · THE SAMURAI</p>
-<h1>Samurai, <span class="slice">SLICE</span> that donate button</h1>
+<h1>Samurai <span class="slice">SLICE</span><br>that donate button</h1>
 <p class="sub">CoryxKenshin — honor, faith, horror, heart.</p>
 <nav class="socials" aria-label="CoryxKenshin socials">
-<a class="yt" href="https://www.youtube.com/@CoryxKenshin" rel="noopener">▶ YouTube</a>
+<a class="yt cta" href="https://www.youtube.com/@CoryxKenshin" rel="noopener">▶ YouTube</a>
 <a href="https://www.instagram.com/coryxkenshin" rel="noopener">Instagram</a>
 <a href="https://x.com/coryxkenshin" rel="noopener">X</a>
 <a href="https://www.tiktok.com/@notcoryxkenshin" rel="noopener">TikTok</a>
@@ -46,4 +53,10 @@ h1 .slice{color:#f5c542}
 <a href="https://archive.org/donate" rel="noopener">Internet Archive</a>
 <a href="https://www.gutenberg.org/donate/" rel="noopener">Project Gutenberg</a></p></section>
 <p class="note">Fan-made tribute by Pendragon.ltd, a venture in formation. Not affiliated with or endorsed by CoryxKenshin. AI-generated tribute artwork. <a href="../">← Back to Pendragon</a></p>
-</main></body></html>
+</main><script>
+const next=new URLSearchParams(location.search).get('next')||'../give/';
+let s=5;const b=document.getElementById('skip'),bar=document.getElementById('bar');
+const tick=()=>{bar.style.width=((5-s)/5*100)+'%';if(s<=0){b.disabled=false;b.textContent='Skip Ad ⏭';clearInterval(i)}else b.textContent='Skip in '+s+'…';s--};
+tick();const i=setInterval(tick,1000);
+b.onclick=()=>location.href=next;
+</script></body></html>

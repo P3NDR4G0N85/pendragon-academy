@@ -14,7 +14,7 @@
     }
   }
   var venmo = c.venmoHandle ? "https://venmo.com/u/" + encodeURIComponent(c.venmoHandle.replace(/^@/, "")) : "";
-  setLink("venmo-btn", venmo, "Support on Venmo");
+  setLink("venmo-btn", venmo, "Donate to Pendragon");
   setLink("company-btn", c.companyPaymentUrl || "", "Support the founding of Pendragon.ltd");
   setLink("acceptance-btn", c.acceptanceWingUrl || "", "Apply at the Acceptance Wing");
   var email = document.getElementById("contact-email");
@@ -69,7 +69,7 @@
         if (status) status.textContent = "Opening the materials library… keep your code private; it is for your personal learning use.";
         window.location.href = c.supporterAccessUrl;
       } else if (status) {
-        status.textContent = "Supporter payments and tier codes are coming soon — nothing is charged or issued automatically yet. If you donated via Venmo, or upgraded by donating the difference, write to the supporter contact above with your payment date, method, and cumulative total (never card details) so your tier can be verified and your code sent.";
+        status.textContent = "Venmo support is live; tier codes are verified by hand — nothing is issued automatically yet. If you donated via Venmo, or upgraded by donating the difference, write to the supporter contact above with your payment date, method, and cumulative total (never card details) so your tier can be verified and your code sent.";
       }
     });
   }
@@ -416,11 +416,11 @@
           (camp.venmoNote ? "&note=" + encodeURIComponent(camp.venmoNote) : "");
         venmoBtn.href = url;
         venmoBtn.removeAttribute("aria-disabled");
-        venmoBtn.textContent = amt ? "Support " + money(amt) + " on Venmo" : "Support on Venmo";
+        venmoBtn.textContent = amt ? "Donate " + money(amt) + " to Pendragon" : "Donate to Pendragon";
       } else {
         venmoBtn.removeAttribute("href");
         venmoBtn.setAttribute("aria-disabled", "true");
-        venmoBtn.textContent = c.venmoHandle ? "Support on Venmo (agree to Terms first)" : "Venmo coming soon";
+        venmoBtn.textContent = c.venmoHandle ? "Donate to Pendragon (agree to Terms first)" : "Donate to Pendragon";
       }
     }
     if (companyBtn) {
