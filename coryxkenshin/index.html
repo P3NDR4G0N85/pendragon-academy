@@ -29,7 +29,10 @@ details.drop{width:100%;text-align:center}
 details.drop summary{cursor:pointer;font-weight:800;background:rgba(10,10,10,.65);border:1px solid rgba(245,197,66,.8);border-radius:999px;padding:10px 18px;list-style:none}
 details.drop summary::-webkit-details-marker{display:none}
 details.drop .links{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin-top:10px}
-</style></head><body><div id="bar"></div><div class="adbar"><span class="ad">AD</span><button id="skip" disabled>Skip in 5…</button></div><main class="bg">
+.bg{max-width:520px;margin:4svh auto;border-radius:22px;box-shadow:0 18px 60px rgba(0,0,0,.65);min-height:auto}
+body{background:linear-gradient(rgba(20,35,18,.94),rgba(20,35,18,.94))}
+.spacer{min-height:18svh}
+</style></head><body><div class="adbar"><span class="ad">AD</span><button id="skip">✕ Close</button></div><main class="bg">
 <p class="kicker">PENDRAGON PRESENTS · THE SAMURAI</p>
 <h1>Samurai <span class="slice">SLICE</span><br>that donate button</h1>
 <p class="sub">CoryxKenshin — honor, faith, horror, heart.</p>
@@ -60,8 +63,5 @@ details.drop .links{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;m
 <p class="note">Fan-made tribute by Pendragon.ltd, a venture in formation. Not affiliated with or endorsed by CoryxKenshin. AI-generated tribute artwork. <a href="../">← Back to Pendragon</a></p>
 <p class="note"><label><input type="checkbox" id="optout"> Don't show me ads on launch</label></p></main><script>
 const next=new URLSearchParams(location.search).get('next')||'../give/';
-let s=5;const b=document.getElementById('skip'),bar=document.getElementById('bar');
-const tick=()=>{bar.style.width=((5-s)/5*100)+'%';if(s<=0){b.disabled=false;b.textContent='Skip Ad ⏭';clearInterval(i)}else b.textContent='Skip in '+s+'…';s--};
-tick();const i=setInterval(tick,1000);
 b.onclick=()=>location.href=next;const o=document.getElementById('optout');if(o){o.checked=localStorage.getItem('pendragon-ad-optout')==='1';o.onchange=()=>localStorage.setItem('pendragon-ad-optout',o.checked?'1':'0')}
 </script></body></html>
