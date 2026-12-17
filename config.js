@@ -231,20 +231,20 @@ window.PENDRAGON_CONFIG = {
     // Note prefilled on Venmo payments, if the provider allows it.
     venmoNote: "Founding support for Pendragon.ltd",
     // Milestone ladder: cumulative USD goals (estimates, editable).
-    // Phase 1 $500 domain/hosting/email/tools; Phase 2 $1,500 app +
+    // Phase 1 $7,500 domain/hosting/email/tools; Phase 2 $22,500 app +
     // Google Play ($25) + Apple Developer ($99/yr) + design/content;
-    // Phase 3 $3,000 school launch; Phase 4 $5,000 formal formation
-    // (filing fees vary by state); Phase 5 $10,000 first school season.
+    // Phase 3 $45,000 school launch; Phase 4 $75,000 formal formation
+    // (filing fees vary by state); Phase 5 $150,000 first school season.
     milestones: [
-      { phase: 1, amount: 500, title: "Lay the foundation stone",
+      { phase: 1, amount: 7500, title: "Lay the foundation stone",
         detail: "Secure the pendragon.ltd domain with WHOIS privacy, hosting, a public venture email, and basic tools — a permanent, private home for the site and Acceptance Wing." },
-      { phase: 2, amount: 1500, title: "Raise the Roundtable Hold",
+      { phase: 2, amount: 22500, title: "Raise the Roundtable Hold",
         detail: "The Camelot & Avalon app made robust — the Roundtable Hold, Uther Pendragon, Learn with Pendragon — released on Google Play, with an iPhone build path through Apple Developer, plus design and content expansion." },
-      { phase: 3, amount: 3000, title: "Open the Acceptance Wing",
+      { phase: 3, amount: 45000, title: "Open the Acceptance Wing",
         detail: "Learn with Pendragon launches: hosting and application forms, course production, student safety and privacy setup, and the first cohort of students." },
-      { phase: 4, amount: 5000, title: "Bring Pendragon.ltd into being",
+      { phase: 4, amount: 75000, title: "Bring Pendragon.ltd into being",
         detail: "Formal company formation: registration, registered agent, EIN/tax ID, business banking, accounting and legal consult, and a trademark filing check." },
-      { phase: 5, amount: 10000, title: "First season of the school",
+      { phase: 5, amount: 150000, title: "First season of the school",
         detail: "First students supported through a full season, expanded Learn with Pendragon courses, and a community and public launch." }
     ],
     // Campaign updates, newest first. Add an entry when something happens.
