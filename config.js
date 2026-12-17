@@ -237,15 +237,15 @@ window.PENDRAGON_CONFIG = {
     // (filing fees vary by state); Phase 5 $150,000 first school season.
     milestones: [
       { phase: 1, amount: 7500, title: "Lay the foundation stone",
-        detail: "Secure the pendragon.ltd domain with WHOIS privacy, hosting, a public venture email, and basic tools — a permanent, private home for the site and Acceptance Wing." },
+        detail: "Secure the pendragon.ltd domain, hosting, public email and tools. Ideas at this stage: live website, free unguided Academy library, Cory spotlight ad as our house ad, Donate to Pendragon button, Round Table partner invitations." },
       { phase: 2, amount: 22500, title: "Raise the Roundtable Hold",
-        detail: "The Camelot & Avalon app made robust — the Roundtable Hold, Uther Pendragon, Learn with Pendragon — released on Google Play, with an iPhone build path through Apple Developer, plus design and content expansion." },
+        detail: "Four apps robust and released — Avalon throne, Roundtable Hold, Learn With Pendragon, Pendragon Academy. Ideas: guided tour with Merlin narration, Personal Safety Center, needs & goals quests, living castle widgets, Google Play release." },
       { phase: 3, amount: 45000, title: "Open the Acceptance Wing",
-        detail: "Learn with Pendragon launches: hosting and application forms, course production, student safety and privacy setup, and the first cohort of students." },
+        detail: "School launches with first cohort. Ideas: Acceptance Wing applications, guided learning (K–8 always free), Academy forum with volunteer moderators, Discord-oriented chat, accredited-school pathways, selling unobtrusive ad space in the Library rotation." },
       { phase: 4, amount: 75000, title: "Bring Pendragon.ltd into being",
-        detail: "Formal company formation: registration, registered agent, EIN/tax ID, business banking, accounting and legal consult, and a trademark filing check." },
+        detail: "Formal company formation — registration, banking, legal, trademark. Ideas: payment/subscription links, supporter tiers live, our own Google Ads campaign, partner outreach to accredited schools, ad-space sales program." },
       { phase: 5, amount: 150000, title: "First season of the school",
-        detail: "First students supported through a full season, expanded Learn with Pendragon courses, and a community and public launch." }
+        detail: "First full season of the school. Ideas: expanded courses and library, Merlin shared mentor for top supporters, community events, sold ad rotation with our house ads, growth toward independent, thriving operation." }
     ],
     // Campaign updates, newest first. Add an entry when something happens.
     updates: [
