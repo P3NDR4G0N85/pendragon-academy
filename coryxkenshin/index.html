@@ -24,6 +24,11 @@ h1 .slice{color:#f5c542}
 #bar{position:fixed;top:0;left:0;height:4px;background:#f5c542;width:0;z-index:10;transition:width 1s linear}
 .cta{animation:pulse 1.6s infinite}
 @keyframes pulse{0%,100%{transform:scale(1)}50%{transform:scale(1.06)}}
+.panel p{display:flex;flex-wrap:wrap;gap:8px;justify-content:center}
+details.drop{width:100%;text-align:center}
+details.drop summary{cursor:pointer;font-weight:800;background:rgba(10,10,10,.65);border:1px solid rgba(245,197,66,.8);border-radius:999px;padding:10px 18px;list-style:none}
+details.drop summary::-webkit-details-marker{display:none}
+details.drop .links{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin-top:10px}
 </style></head><body><div id="bar"></div><div class="adbar"><span class="ad">AD</span><button id="skip" disabled>Skip in 5…</button></div><main class="bg">
 <p class="kicker">PENDRAGON PRESENTS · THE SAMURAI</p>
 <h1>Samurai <span class="slice">SLICE</span><br>that donate button</h1>
@@ -39,19 +44,19 @@ h1 .slice{color:#f5c542}
 <div class="spacer"></div>
 <section class="panel"><h2>Monsters We Make — read free</h2>
 <p>Free chapters on Monsters We Make Mondays. Start free, support the venture by buying volumes direct.</p>
-<p><a href="https://monsterswemake.com" rel="noopener">Read Monsters We Make</a>
+<details class="drop"><summary>📖 Read & follow ▾</summary><div class="links"><a href="https://monsterswemake.com" rel="noopener">Read Monsters We Make</a>
 <a href="https://www.instagram.com/monsterswemake" rel="noopener">@monsterswemake</a>
-<a href="https://x.com/monsterswemake" rel="noopener">Manga on X</a></p></section>
+<a href="https://x.com/monsterswemake" rel="noopener">Manga on X</a></p></div></details></section>
 <section class="panel"><h2>💛 Give to good causes</h2>
 <p>Gifts go straight to each cause — Pendragon never touches them, and they grant no access or tier.</p>
-<p><a href="https://donate.wikimedia.org" rel="noopener">Wikipedia / Wikimedia</a>
+<details class="drop"><summary>💛 Choose a cause ▾</summary><div class="links"><a href="https://donate.wikimedia.org" rel="noopener">Wikipedia / Wikimedia</a>
 <a href="https://www.stjude.org/donate" rel="noopener">St. Jude</a>
 <a href="https://www.ala.org/donate-to-ala" rel="noopener">American Library Association</a>
 <a href="https://www.khanacademy.org/donate" rel="noopener">Khan Academy</a>
 <a href="https://complexly.com/support" rel="noopener">CrashCourse</a>
 <a href="https://www.amnh.org/join-support/donate" rel="noopener">American Museum of Natural History</a>
 <a href="https://archive.org/donate" rel="noopener">Internet Archive</a>
-<a href="https://www.gutenberg.org/donate/" rel="noopener">Project Gutenberg</a></p></section>
+<a href="https://www.gutenberg.org/donate/" rel="noopener">Project Gutenberg</a></p></div></details></section>
 <p class="note">Fan-made tribute by Pendragon.ltd, a venture in formation. Not affiliated with or endorsed by CoryxKenshin. AI-generated tribute artwork. <a href="../">← Back to Pendragon</a></p>
 </main><script>
 const next=new URLSearchParams(location.search).get('next')||'../give/';
