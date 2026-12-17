@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+Disallow: /support/thanks/
+Sitemap: https://pendragon.ltd/sitemap.xml
