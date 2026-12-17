@@ -237,15 +237,15 @@ window.PENDRAGON_CONFIG = {
     // (filing fees vary by state); Phase 5 $150,000 first school season.
     milestones: [
       { phase: 1, amount: 7500, title: "Lay the foundation stone",
-        detail: "Secure the pendragon.ltd domain, hosting, public email and tools. Ideas at this stage: live website, free unguided Academy library, Cory spotlight ad as our house ad, Donate to Pendragon button, Round Table partner invitations." },
+        detail: "Secure the pendragon.ltd domain, hosting, public email and tools. Ideas at this stage: live website, free unguided Academy library, Cory spotlight ad as our house ad, Donate to Pendragon button, Round Table partner invitations. Investor view: a live public face, a free library building audience at zero acquisition cost, and house advertising inventory already in place." },
       { phase: 2, amount: 22500, title: "Raise the Roundtable Hold",
-        detail: "Four apps robust and released — Avalon throne, Roundtable Hold, Learn With Pendragon, Pendragon Academy. Ideas: guided tour with Merlin narration, Personal Safety Center, needs & goals quests, living castle widgets, Google Play release." },
+        detail: "Four apps robust and released — Avalon throne, Roundtable Hold, Learn With Pendragon, Pendragon Academy. Ideas: guided tour with Merlin narration, Personal Safety Center, needs & goals quests, living castle widgets, Google Play release. Investor view: four linked products with retention mechanics — quests, living castle, guided tours — and a founder operations layer no competitor pairs with a school." },
       { phase: 3, amount: 45000, title: "Open the Acceptance Wing",
-        detail: "School launches with first cohort. Ideas: Acceptance Wing applications, guided learning (K–8 always free), Academy forum with volunteer moderators, Discord-oriented chat, accredited-school pathways, selling unobtrusive ad space in the Library rotation." },
+        detail: "School launches with first cohort. Ideas: Acceptance Wing applications, guided learning (K–8 always free), Academy forum with volunteer moderators, Discord-oriented chat, accredited-school pathways, selling unobtrusive ad space in the Library rotation. Investor view: guided-learning revenue begins, K–8 free as the trust engine, community forum lowering support costs, and ad-space sales opening a second revenue line." },
       { phase: 4, amount: 75000, title: "Bring Pendragon.ltd into being",
-        detail: "Formal company formation — registration, banking, legal, trademark. Ideas: payment/subscription links, supporter tiers live, our own Google Ads campaign, partner outreach to accredited schools, ad-space sales program." },
+        detail: "Formal company formation — registration, banking, legal, trademark. Ideas: payment/subscription links, supporter tiers live, our own Google Ads campaign, partner outreach to accredited schools, ad-space sales program. Investor view: a formed company with payment rails, supporter tiers, a Google Ads growth channel, and accredited partners lending credibility and pathways." },
       { phase: 5, amount: 150000, title: "First season of the school",
-        detail: "First full season of the school. Ideas: expanded courses and library, Merlin shared mentor for top supporters, community events, sold ad rotation with our house ads, growth toward independent, thriving operation." }
+        detail: "First full season of the school. Ideas: expanded courses and library, Merlin shared mentor for top supporters, community events, sold ad rotation with our house ads, growth toward independent, thriving operation. Investor view: a full season of students, recurring guidance revenue, sold advertising rotation, and a brand ready to scale beyond one founder." }
     ],
     // Campaign updates, newest first. Add an entry when something happens.
     updates: [
